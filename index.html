@@ -3,355 +3,135 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Wilson S. Martins | Academic Homepage</title>
-
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Inter,Arial,sans-serif;background:#f5f7fb;color:#1f2937;line-height:1.7}
-.container{max-width:1100px;margin:auto;padding:0 24px}
-
-.hero {
-    display: grid;
-    grid-template-columns: 1.4fr 0.6fr; /* text dominates */
-    gap: 40px;
-    align-items: center;
-}
-    
-header {
-    background:
-        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
-        url("many_body_lousa.jpeg");
-    background-size: cover;
-    background-position: center;
-    color: white;
-    padding: 80px 0;
-    min-height: 85vh;   /* 👈 important */
-    display: flex;
-    align-items: center;
-}
-
-nav{margin-top:25px;display:flex;flex-wrap:wrap;gap:14px}
-nav a{
-color:white;
-text-decoration:none;
-padding:10px 14px;
-border:1px solid rgba(255,255,255,.25);
-border-radius:999px;
-transition:.3s;
-}
-nav a:hover{background:rgba(255,255,255,.12)}
-
-.hero-buttons{
-margin-top:28px;
-display:flex;
-flex-wrap:wrap;
-gap:14px;
-}
-
-.btn{
-display:inline-flex;
-align-items:center;
-gap:10px;
-padding:12px 18px;
-border-radius:999px;
-text-decoration:none;
-font-weight:600;
-transition:.3s;
-}
-
-.btn-primary{
-background:white;
-color:#1d4ed8;
-}
-
-.btn-primary:hover{
-transform:translateY(-2px);
-box-shadow:0 8px 20px rgba(0,0,0,.15);
-}
-
-.icon-link{
-width:46px;
-height:46px;
-display:flex;
-align-items:center;
-justify-content:center;
-border-radius:50%;
-background:rgba(255,255,255,.12);
-color:white;
-font-size:20px;
-text-decoration:none;
-transition:.3s;
-}
-
-.icon-link:hover{
-background:white;
-color:#1d4ed8;
-transform:translateY(-2px);
-}
-
-section{padding:60px 0}
-h2{font-size:30px;color:#0f172a;margin-bottom:20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
-
-.card{
-background:white;
-padding:22px;
-border-radius:18px;
-box-shadow:0 8px 24px rgba(0,0,0,.06);
-}
-
-.pub-links{
-margin-top:12px;
-display:flex;
-gap:10px;
-flex-wrap:wrap;
-}
-
-.small-btn{
-font-size:14px;
-padding:8px 12px;
-background:#eff6ff;
-color:#1d4ed8;
-text-decoration:none;
-border-radius:999px;
-font-weight:600;
-}
-
-.small-btn:hover{
-background:#dbeafe;
-}
-
-ul{padding-left:18px}
-
-footer{
-background:#0f172a;
-color:#cbd5e1;
-padding:30px 0;
-margin-top:40px;
-}
-
-.tag{
-display:inline-block;
-background:#dbeafe;
-color:#1d4ed8;
-padding:6px 12px;
-border-radius:999px;
-font-size:14px;
-margin:4px 6px 0 0;
-}
-
-.hero img {
-    width: 280px;
-    height: 280px;
-    margin-top: 1px;
-    object-fit: cover;
-    border-radius: 50%;
-    border: 3px solid rgba(255,255,255,0.6);
-    box-shadow: 0 15px 35px rgba(0,0,0,0.3);
-    justify-self: center;
-}
-
-@media(max-width:850px){
-    .hero {
-        grid-template-columns: 1fr;
-        text-align: center;
-    }
-
-    .hero img {
-        margin-top: 30px;
-    }
-}
-</style>
+<title>Wilson S. Martins</title>
+<meta name="description" content="Wilson S. Martins, theoretical atomic, molecular and optical physicist at the University of Massachusetts Boston.">
+<link rel="stylesheet" href="style.css">
 </head>
-
 <body>
+<div class="page">
 
-<header>
-<div class="container hero">
-
-<div>
-<h1 style="font-size:48px;margin-bottom:12px;">Wilson S. Martins</h1>
-
-<p style="font-size:20px;opacity:.95;">
-Postdoctoral Research Assistant, UMass Boston (Robin Côté's group)
-</p>
-
-<p style="margin-top:16px;font-size:18px;max-width:650px;">
-Theoretical AMO physics, Rydberg atoms and ions, quantum simulation, driven-dissipative dynamics.
-</p>
-
-<nav>
-<a href="#about">About</a>
+<nav class="site-nav" aria-label="Main">
 <a href="#research">Research</a>
 <a href="#publications">Publications</a>
+<a href="#notes">Lecture notes</a>
 <a href="#talks">Talks</a>
 <a href="#teaching">Teaching</a>
-<a href="#notes">Notes</a>
 <a href="#contact">Contact</a>
+<a href="cv.html">Curriculum vitae</a>
 </nav>
 
-<div class="hero-buttons">
-
-<a href="CV_wmartins.pdf" class="btn btn-primary" download>
-<i class="fa-solid fa-file-arrow-down"></i> Download CV
-</a>
-
-<a href="https://scholar.google.com/citations?user=uKBqaYIAAAAJ&hl=en" target="_blank" class="icon-link" title="Google Scholar">
-<i class="fa-brands fa-google"></i>
-</a>
-
-<a href="https://orcid.org/0000-0002-8425-1311" target="_blank" class="icon-link" title="ORCID">
-<i class="fa-brands fa-orcid"></i>
-</a>
-
-<a href="https://github.com/wsantmartins" target="_blank" class="icon-link" title="GitHub">
-<i class="fa-brands fa-github"></i>
-</a>
-
-</div>
-</div>
-
+<header class="masthead">
 <div>
-<img src="sitephoto.jpeg" alt="Wilson presenting research talk">
-</div>
-
-</div>
-</header>
-
-<section id="about">
-<div class="container">
-<h2>About</h2>
-<div class="card">
-<p>
-Microscopic systems are at the heart of many emerging technologies, especially those that harness quantum effects to outperform classical approaches. In my research, I am particularly interested in how environmental influences, such as external fields, radiation, and vibrational forces, shape the dynamics of microscopic systems and their quantum behavior. My goal is not only to understand and mitigate unwanted noise, but also to develop realistic theoretical descriptions that account for imperfect isolation in future quantum technologies, always in close connection with the latest experimental advances.
-
-I completed my Ph.D. at the University of Tübingen (Germany), where I worked on quantum simulation, open quantum dynamics, and the physics of Rydberg atoms and ions. Recently, I have also been interested in molecular systems and hybrid atomic systems for quantum information.
+<h1>Wilson S. Martins</h1>
+<p>Postdoctoral Research Associate in theoretical atomic, molecular and optical physics<br>
+Department of Physics, University of Massachusetts Boston (Robin Côté’s group)</p>
+<p class="links">
+<a href="mailto:W.SantanaMartins@umb.edu">Email</a>
+<a href="https://scholar.google.com/citations?user=uKBqaYIAAAAJ&amp;hl=en">Google Scholar</a>
+<a href="https://orcid.org/0000-0002-8425-1311">ORCID</a>
+<a href="https://github.com/wsantmartins">GitHub</a>
 </p>
 </div>
+<img src="portrait.jpg" width="344" height="430" alt="Wilson S. Martins in front of a blackboard">
+</header>
+
+<section class="block" id="about">
+<h2>About</h2>
+<div>
+<p>Microscopic systems are at the heart of many emerging technologies, especially those that harness quantum effects to outperform classical approaches. In my research, I am particularly interested in how environmental influences, such as external fields, radiation, and vibrational forces, shape the dynamics of microscopic systems and their quantum behavior. My goal is not only to understand and mitigate unwanted noise, but also to develop realistic theoretical descriptions that account for imperfect isolation in future quantum technologies, always in close connection with the latest experimental advances.</p>
+<p>I completed my Ph.D. at the University of Tübingen (Germany), where I worked on quantum simulation, open quantum dynamics, and the physics of Rydberg atoms and ions. Recently, I have also been interested in molecular systems and hybrid atomic systems for quantum information.</p>
 </div>
 </section>
 
-<section id="research">
-<div class="container">
-<h2>Research Interests</h2>
-
-<span class="tag">Rydberg atoms and ions</span>
-<span class="tag">Floquet physics</span>
-<span class="tag">Quantum thermodynamics</span>
-<span class="tag">Open quantum systems</span>
-<span class="tag">Driven-dissipative dynamics</span>
-<span class="tag">AMO theory</span>
-
+<section class="block" id="research">
+<h2>Research</h2>
+<div>
+<ul class="entries tight">
+<li><b>Rydberg atoms and ions.</b> Quantum simulation of spin models with trapped Rydberg ions, and the effect of trap fields and micromotion on Rydberg excitation.</li>
+<li><b>Open and driven quantum systems.</b> Floquet physics, driven-dissipative dynamics, non-Markovianity and quantum thermodynamics.</li>
+<li><b>Molecules and long-range interactions.</b> Retardation and QED corrections to the interaction between atoms at large separation.</li>
+</ul>
 </div>
 </section>
 
-<section id="publications">
-<div class="container">
-<h2>Selected Publications</h2>
-
-<div class="grid">
-
-<div class="card">
-Impact of micromotion and field-axis misalignment on the excitation of Rydberg states of ions in a Paul trap.<br>
-<i>Phys. Rev. A</i> 111, 043106 (2025).
-
-<div class="pub-links">
-<a href="https://doi.org/10.1103/PhysRevA.111.043106" class="small-btn">DOI</a>
-<a href="https://journals.aps.org/pra/abstract/10.1103/PhysRevA.111.043106" class="small-btn">Article</a>
-</div>
-</div>
-
-<div class="card">
-Quasiperiodic Floquet-Gibbs states in Rydberg atomic systems.<br>
-<i>Phys. Rev. A</i> 111, L010202 (2025).
-
-<div class="pub-links">
-<a href="https://doi.org/10.1103/PhysRevA.111.L010202" class="small-btn">DOI</a>
-<a href="https://journals.aps.org/pra/abstract/10.1103/PhysRevA.111.L010202" class="small-btn">Article</a>
-</div>
-</div>
-
-<div class="card">
-Rydberg-ion flywheel for quantum work storage.<br>
-<i>Phys. Rev. A</i> 108, L050201 (2023).
-
-<div class="pub-links">
-<a href="https://doi.org/10.1103/PhysRevA.108.L050201" class="small-btn">DOI</a>
-<a href="https://journals.aps.org/pra/abstract/10.1103/PhysRevA.108.L050201" class="small-btn">Article</a>
-</div>
-</div>
-
-<div class="card">
-Quantum simulation with Rydberg ions in a Penning trap.<br>
-arXiv:2601.01626 (2026).
-
-<div class="pub-links">
-<a href="https://arxiv.org/abs/2601.01626" target="_blank" class="small-btn">arXiv</a>
-</div>
-</div>
-
-</div>
+<section class="block" id="publications">
+<h2>Publications</h2>
+<div>
+<ol class="entries">
+<li>
+<a href="https://doi.org/10.1016/j.physleta.2026.132484">Decoherence function as a probe of non-Markovianity and environmental redundancy in an Ising spin bath</a><br>
+W. S. Martins, D. O. Soares-Pinto<br>
+<span class="muted"><i>Physics Letters A</i>, 132484 (2026)</span>
+<span class="extra"><a href="https://arxiv.org/abs/2110.03490">arXiv</a><a href="https://github.com/wsantmartins/2026Decoherence">Code</a></span>
+</li>
+<li>
+<a href="https://doi.org/10.1103/lsny-pn24">Quantum simulation with Rydberg ions in a Penning trap</a><br>
+W. S. Martins, M. Hennrich, F. Schmidt-Kaler, I. Lesanovsky<br>
+<span class="muted"><i>PRX Quantum</i> <b>7</b>, 033064 (2026)</span>
+<span class="extra"><a href="https://arxiv.org/abs/2601.01626">arXiv</a></span>
+</li>
+<li>
+<a href="https://doi.org/10.1103/PhysRevA.111.043106">Impact of micromotion and field-axis misalignment on the excitation of Rydberg states of ions in a Paul trap</a><br>
+W. S. Martins, J. Wilkinson, M. Hennrich, I. Lesanovsky<br>
+<span class="muted"><i>Physical Review A</i> <b>111</b>, 043106 (2025), Editors’ Suggestion</span>
+</li>
+<li>
+<a href="https://doi.org/10.1103/PhysRevA.111.L010202">Quasiperiodic Floquet–Gibbs states in Rydberg atomic systems</a><br>
+W. S. Martins, F. Carollo, K. Brandner, I. Lesanovsky<br>
+<span class="muted"><i>Physical Review A</i> <b>111</b>, L010202 (2025), Letter</span>
+</li>
+<li>
+<a href="https://doi.org/10.1103/PhysRevA.108.L050201">Rydberg-ion flywheel for quantum work storage</a><br>
+W. S. Martins, F. Carollo, W. Li, K. Brandner, I. Lesanovsky<br>
+<span class="muted"><i>Physical Review A</i> <b>108</b>, L050201 (2023), Letter</span>
+</li>
+</ol>
 </div>
 </section>
 
-<section id="talks">
-<div class="container">
-<h2>Talks & Conferences</h2>
-
-<div class="grid">
-<div class="card">Bridging Physics & Mathematics of Quantum Chaos, Helsinki (2024)</div>
-<div class="card">13th Nottingham Symposium on Quantum Systems — Invited Talk (2023)</div>
-<div class="card">DPG SAMOP Conference, Hannover (2023)</div>
-<div class="card">ECCTI — Poster (2024)</div>
-</div>
-
+<section class="block" id="notes">
+<h2>Lecture notes</h2>
+<div>
+<h3><a href="notes/retardation-effects-in-dispersive-interactions.pdf">Retardation effects in the dispersive interaction of molecules</a></h3>
+<p>Notes for the Atomic Physics course at UMass Boston, 2026. They start from linear response theory and the polarizability of an atom, then derive the London–van der Waals interaction between two atoms and its retarded Casimir–Polder form.</p>
+<p class="muted">PDF, 20 pages</p>
 </div>
 </section>
 
-<section id="teaching">
-<div class="container">
-<h2>Teaching (Tutoring)</h2>
-
-<div class="grid">
-<div class="card">Classical Field Theory</div>
-<div class="card">Condensed Matter Quantum Many-Body Theory</div>
-<div class="card">Statistical Physics & Thermodynamics</div>
-</div>
-
-</div>
-</section>
-
-<section id="notes">
-<div class="container">
-<h2>Physics Notes</h2>
-<div class="card">
-Coming soon: accessible notes on Floquet systems, Zeeman physics,
-open quantum systems, Rydberg atoms, and AMO methods.
-</div>
+<section class="block" id="talks">
+<h2>Talks</h2>
+<div>
+<ul class="entries tight dated">
+<li><span>Center for Quantum Coherence and Quantum Science, University of Rochester (invited talk)<br><i>Quantum simulation with Rydberg ions in a Penning trap</i></span><span class="when">2026</span></li>
+<li><span>Bridging Physics &amp; Mathematics of Quantum Chaos, Helsinki (talk)<br><i>Quasiperiodic Floquet–Gibbs states in Rydberg atomic systems</i></span><span class="when">2024</span></li>
+<li><span>Early Career Conference in Trapped Ions, ECCTI (poster)<br><i>Floquet–Gibbs states in laser-driven atomic systems</i></span><span class="when">2024</span></li>
+<li><span>13th Nottingham Symposium on Quantum Systems (invited talk)<br><i>A Rydberg ion quantum engine</i></span><span class="when">2023</span></li>
+<li><span>DPG SAMOP Conference, Hannover (talk)<br><i>A Rydberg ion quantum engine</i></span><span class="when">2023</span></li>
+</ul>
 </div>
 </section>
 
-<section id="contact">
-<div class="container">
+<section class="block" id="teaching">
+<h2>Teaching</h2>
+<div>
+<ul class="entries tight">
+<li><b>University of Massachusetts Boston.</b> Special topics in Atomic, Molecular and Optical Physics (current)</li>
+<li><b>University of Tübingen.</b> Classical Field Theory (2023–2024), Condensed Matter Quantum Many-Body Field Theory, Statistical Physics and Thermodynamics</li>
+<li><b>University of São Paulo.</b> Physics Laboratory I &amp; II (2020–2021)</li>
+</ul>
+</div>
+</section>
+
+<section class="block" id="contact">
 <h2>Contact</h2>
-
-<div class="card">
-<p>Email: W.SantanaMartins@umb.edu</p>
-<p>GitHub: github.com/wsantmartins</p>
-<p>ORCID: 0000-0002-8425-1311</p>
-</div>
-
+<div>
+<p><a href="mailto:W.SantanaMartins@umb.edu">W.SantanaMartins@umb.edu</a><br>
+Department of Physics, University of Massachusetts Boston<br>
+100 Morrissey Boulevard, Boston, MA 02125, USA</p>
 </div>
 </section>
 
-<footer>
-<div class="container">
-© 2026 Wilson S. Martins
+<footer>© 2026 Wilson S. Martins</footer>
 </div>
-</footer>
-
 </body>
 </html>
-
